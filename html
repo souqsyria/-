@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البوابة الحكومية</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #f5f7fa; }
+        .header { background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 15px; }
+        .logo-icon { width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+        .btn { padding: 10px 25px; border-radius: 25px; cursor: pointer; border: none; font-size: 14px; transition: 0.3s; }
+        .btn-outline { background: transparent; border: 2px solid white; color: white; }
+        .btn-primary { background: white; color: #1a237e; }
+        .nav { background: white; padding: 15px 40px; display: flex; gap: 30px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .nav-item { padding: 10px 20px; border-radius: 10px; cursor: pointer; transition: 0.3s; }
+        .nav-item:hover, .nav-item.active { background: #e3f2fd; color: #1a237e; font-weight: bold; }
+        .main { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .login-section { display: flex; justify-content: center; margin: 50px 0; }
+        .login-box { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); width: 100%; max-width: 450px; }
+        .login-box h2 { text-align: center; margin-bottom: 30px; color: #1a237e; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; color: #555; }
+        .form-group input { width: 100%; padding: 15px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 16px; }
+        .form-group input:focus { border-color: #1a237e; outline: none; }
+        .login-btn { width: 100%; padding: 15px; background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; border: none; border-radius: 10px; font-size: 18px; cursor: pointer; transition: 0.3s; }
+        .login-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(26, 35, 126, 0.4); }
+        .services-title { margin: 40px 0 20px; color: #333; }
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: white; border-radius: 15px; padding: 25px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); transition: 0.3s; cursor: pointer; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+        .card-icon { width: 60px; height: 60px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin-bottom: 15px; }
+        .card-icon.blue { background: #e3f2fd; }
+        .card-icon.green { background: #e8f5e9; }
+        .card-icon.orange { background: #fff3e0; }
+        .card-icon.purple { background: #f3e5f5; }
+        .card h3 { font-size: 18px; margin-bottom: 10px; color: #333; }
+        .card p { color: #666; font-size: 14px; }
+        .footer { background: #1a237e; color: white; padding: 40px; margin-top: 50px; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+        .footer h4 { margin-bottom: 20px; }
+        .footer ul { list-style: none; }
+        .footer li { margin-bottom: 10px; }
+        .footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        .footer a:hover { color: white; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">🇸🇦</div>
+            <div>
+                <h1>البوابة الحكومية</h1>
+                <p style="font-size: 12px; opacity: 0.8;">Government Portal</p>
+            </div>
+        </div>
+        <div>
+            <button class="btn btn-outline">تسجيل دخول</button>
+            <button class="btn btn-primary">إنشاء حساب</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <div class="nav-item active">الرئيسية</div>
+        <div class="nav-item">أفراد</div>
+        <div class="nav-item">أعمال</div>
+        <div class="nav-item">موظفين</div>
+        <div class="nav-item">زائرين</div>
+    </nav>
+    <main class="main">
+        <section class="login-section">
+            <div class="login-box">
+                <h2>🔐 تسجيل الدخول</h2>
+                <form>
+                    <div class="form-group">
+                        <label>اسم المستخدم أو رقم الهوية</label>
+                        <input type="text" placeholder="أدخل رقم الهوية">
+                    </div>
+                    <div class="form-group">
+                        <label>كلمة المرور</label>
+                        <input type="password" placeholder="أدخل كلمة المرور">
+                    </div>
+                    <button class="login-btn">تسجيل الدخول</button>
+                </form>
+            </div>
+        </section>
+        <h2 class="services-title">الخدمات الرئيسية</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon blue">🛂</div>
+                <h3>تأشيرات الدخول</h3>
+                <p>تأشيرات خروج وعودة، تأشيرات زيارة، تأشيرات عمل</p>
+            </div>
+            <div class="card">
+                <div class="card-icon green">🏠</div>
+                <h3>الإقامة والجوازات</h3>
+                <p>تجديد الإقامة، إصدار جواز السفر، نقل الخدمات</p>
+            </div>
+            <div class="card">
+                <div class="card-icon orange">🚗</div>
+                <h3>الخدمات المرورية</h3>
+                <p>تجديد رخصة القيادة، تسجيل المركبات، المخالفات</p>
+            </div>
+            <div class="card">
+                <div class="card-icon purple">📋</div>
+                <h3>الأحوال المدنية</h3>
+                <p>شهادات الميلاد، شهادات الوفاة، سجل الأسرة</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">الخدمات</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>الجهات الحكومية</h4>
+                <ul>
+                    <li><a href="#">وزارة الداخلية</a></li>
+                    <li><a href="#">الأحوال المدنية</a></li>
+                    <li><a href="#">الجوازات</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>الدعم</h4>
+                <ul>
+                    <li><a href="#">مركز المساعدة</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                    <li><a href="#">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
